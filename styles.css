@@ -1,0 +1,60 @@
+body{
+    margin: 50px 50px;
+    padding: 10px 10px;
+    text-align: center;
+    background-color: #141313;
+    color: #E4E4E4;
+    font-family: 'Parkinsans';
+}
+
+#myH1{
+    font-size: 4em;
+}
+
+#diceInput {
+    font-family: 'Parkinsans';
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 1.2em;
+}
+
+.text{
+    font-family: 'Parkinsans';
+    font-size: 1.3em;
+    
+}
+
+#myRoll{
+    margin-left: 8px;
+    font-size: 1em;
+    padding: 4px 8px;
+    font-family: 'Parkinsans';
+    background-color: rgb(109, 222, 215);
+    transition: background-color 0.3s ease;
+    border: none;
+    border-radius: 2px;
+}
+
+#myRoll:hover{
+    background-color: rgb(34, 120, 114);
+}
+
+#myRoll:active{
+    background-color: rgb(5, 55, 52);
+}
+
+#diceText{
+    font-size: 1.5em;
+    max-width: 500px;
+    display: inline-block;
+    margin-top: 30px;
+}
+#diceImg{
+    max-width: 900px;
+    display: inline-block;
+    margin-top: 10px;
+}
+#diceImg img{
+    height: 90px;
+    width: auto;
+}
